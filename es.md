@@ -1,6 +1,6 @@
 # CheckTrip — Política de Privacidad
 
-**Última actualización: 4 de noviembre de 2026**
+**Última revisión: 16 de noviembre de 2026**
 
 **Idioma:** [English](index.html) | [Português](pt-br.html) | Español
 
@@ -40,11 +40,13 @@ Estos permisos pueden incluir:
 
 Los permisos se utilizan para sus respectivas funciones. Desactivar permisos opcionales puede limitar esas funciones, sin impedir el uso de otras características.
 
+Si el usuario concede acceso a las notificaciones en Android, CheckTrip puede leer el título y el contenido de las notificaciones de otras aplicaciones para identificar importes y sugerir gastos durante un viaje. El usuario puede desactivar la función o bloquear aplicaciones en las opciones disponibles y revocar el acceso en los ajustes de Android. Las sugerencias pueden contener origen, importe, moneda, hora y viaje asociado; se almacenan localmente para su revisión, con un límite de 100 registros. No se registra automáticamente un gasto sin la acción del usuario.
+
 ## 4. Publicidad y servicios de Google
 
 CheckTrip integra Google AdMob y la Plataforma de Mensajes para Usuarios de Google (UMP), utilizados para la infraestructura publicitaria y la gestión de las opciones de privacidad.
 
-La publicidad se encuentra en preparación y pruebas. Los anuncios reales todavía no están habilitados en la versión de desarrollo descrita en esta política.
+La aplicación integra servicios publicitarios y puede solicitar anuncios cuando lo permitan las opciones de privacidad aplicables. Su visualización depende de la disponibilidad, el dispositivo, la región y los servicios de Google; esto no significa que cada usuario vaya a ver un anuncio.
 
 Cuando los servicios publicitarios estén habilitados, Google y sus socios podrán procesar información técnica como:
 

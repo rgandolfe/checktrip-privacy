@@ -1,6 +1,6 @@
 # CheckTrip — Privacy Policy
 
-**Last updated: November 4, 2026**
+**Last reviewed: November 16, 2026**
 
 **Language:** English | [Português](pt-br.html) | [Español](es.html)
 
@@ -40,11 +40,13 @@ These may include:
 
 Permissions are used for their associated functions. Disabling optional permissions may limit those functions but does not prevent the use of unrelated features.
 
+If you grant notification access in Android, CheckTrip may read notification titles and content from other apps to identify monetary amounts and suggest expenses during a trip. You can turn off the feature or block apps in the available settings and revoke access in Android settings. Suggestions may contain the source, amount, currency, time and associated trip; they are stored locally for review, limited to 100 records. An expense is not recorded automatically without user action.
+
 ## 4. Advertising and Google Services
 
 CheckTrip integrates Google AdMob and Google's User Messaging Platform (UMP) for advertising infrastructure and privacy choice management.
 
-Advertising is currently being prepared and tested. Real advertisements are not yet enabled in the development version described by this policy.
+The app integrates advertising services and may request ads when applicable privacy choices permit. Whether an ad is displayed depends on availability, device, region, and Google services; this does not mean that a particular user will see an ad.
 
 When advertising services are enabled, Google and its advertising partners may process technical information such as:
 
