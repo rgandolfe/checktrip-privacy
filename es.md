@@ -1,6 +1,6 @@
 # CheckTrip — Política de Privacidad
 
-**Última revisión: 16 de noviembre de 2026**
+**Última revisión: 8 de diciembre de 2026**
 
 **Idioma:** [English](index.html) | [Português](pt-br.html) | Español
 
@@ -105,7 +105,7 @@ El usuario puede ponerse en contacto con el desarrollador para consultar sobre i
 
 CheckTrip está preparando suscripciones opcionales para eliminar la publicidad y contribuciones voluntarias mediante proveedores externos.
 
-Estas funciones de pago todavía no están activas en la versión de desarrollo cubierta por esta política.
+Estas funciones de pago no están activas en la versión 1.0.0 cubierta por esta política.
 
 Cuando estén disponibles, los pagos serán procesados por los proveedores correspondientes, como Google Play, instituciones de pago Pix o Stripe, según corresponda.
 
@@ -135,6 +135,8 @@ Los usuarios deben evitar almacenar información personal sensible innecesaria y
 
 Según la legislación aplicable, incluida la Ley General de Protección de Datos de Brasil (LGPD), el RGPD y las leyes estatales pertinentes de Estados Unidos, los usuarios podrán tener derechos de acceso, rectificación, eliminación y solicitud de información sobre el tratamiento de sus datos personales.
 
+Cuando corresponda, el usuario también podrá retirar el consentimiento para el tratamiento basado en este, sin afectar a la licitud del tratamiento anterior, y presentar una reclamación ante la autoridad de protección de datos competente.
+
 La información almacenada localmente puede gestionarse mediante las funciones disponibles en la aplicación.
 
 Las opciones relacionadas con los servicios publicitarios de Google podrán gestionarse mediante las herramientas de consentimiento disponibles en la aplicación, cuando corresponda.
@@ -151,7 +153,7 @@ La versión más reciente estará disponible en esta página, junto con la fecha
 
 **Aplicación:** CheckTrip  
 **Plataforma:** Android  
-**Desarrollador:** CheckTrip — Desarrollador Independiente de Aplicaciones  
+**Responsable:** Rômulo Gandolfe — Shiny Scalp, desarrollador independiente  
 **Contacto de privacidad:** shinyscalpapps@gmail.com
 
 ---
