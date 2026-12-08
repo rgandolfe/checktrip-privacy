@@ -1,6 +1,6 @@
 # CheckTrip — Política de Privacidade
 
-**Última revisão: 16 de novembro de 2026**
+**Última revisão: 8 de dezembro de 2026**
 
 **Idioma:** [English](index.html) | Português | [Español](es.html)
 
@@ -105,7 +105,7 @@ O usuário pode entrar em contato com o desenvolvedor para esclarecer dúvidas s
 
 O CheckTrip está preparando assinaturas opcionais para remoção de publicidade e contribuições voluntárias por serviços externos.
 
-Esses recursos de pagamento ainda não estão ativos na versão de desenvolvimento abrangida por esta política.
+Esses recursos de pagamento não estão ativos na versão 1.0.0 abrangida por esta política.
 
 Quando disponibilizados, os pagamentos serão processados pelos respectivos fornecedores, como Google Play, instituições de pagamento Pix ou Stripe, conforme aplicável.
 
@@ -135,6 +135,8 @@ Os usuários devem evitar armazenar informações pessoais sensíveis desnecess�
 
 Conforme a legislação aplicável, incluindo a Lei Geral de Proteção de Dados Pessoais (LGPD), o GDPR e legislações estaduais pertinentes dos Estados Unidos, os usuários poderão ter direitos de acesso, correção, exclusão e solicitação de informações sobre o tratamento de seus dados pessoais.
 
+Quando aplicável, o usuário também pode retirar o consentimento para tratamento baseado em consentimento, sem afetar a legalidade do tratamento anterior, e apresentar reclamação à autoridade de proteção de dados competente.
+
 As informações armazenadas localmente podem ser gerenciadas pelas funcionalidades disponíveis no aplicativo.
 
 As escolhas relacionadas aos serviços de publicidade do Google poderão ser gerenciadas pelos mecanismos de consentimento disponibilizados no aplicativo, quando aplicáveis.
@@ -151,7 +153,7 @@ A versão mais recente será publicada nesta página, acompanhada da data de atu
 
 **Aplicativo:** CheckTrip  
 **Plataforma:** Android  
-**Desenvolvedor:** CheckTrip — Desenvolvedor Independente de Aplicativo  
+**Responsável:** Rômulo Gandolfe — Shiny Scalp, desenvolvedor independente  
 **Contato de privacidade:** shinyscalpapps@gmail.com
 
 ---
