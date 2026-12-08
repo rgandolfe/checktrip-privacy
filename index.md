@@ -1,6 +1,6 @@
 # CheckTrip — Privacy Policy
 
-**Last reviewed: November 16, 2026**
+**Last reviewed: December 8, 2026**
 
 **Language:** English | [Português](pt-br.html) | [Español](es.html)
 
@@ -36,7 +36,7 @@ These may include:
 - **Camera and files:** to add photographs, documents, and attachments.
 - **Notifications:** to provide reminders and other application notifications.
 - **Notification access:** when explicitly enabled, to support features that identify financial information from notifications.
-- **Internet and network state:** to support advertising consent and advertising services, when applicable.
+- **Internet and network state:** for advertising consent and advertising services, when applicable.
 
 Permissions are used for their associated functions. Disabling optional permissions may limit those functions but does not prevent the use of unrelated features.
 
@@ -105,7 +105,7 @@ Users may contact the developer for questions about information processed direct
 
 CheckTrip is preparing optional subscriptions to remove advertising and voluntary contributions through external payment providers.
 
-These payment features are not yet active in the development version covered by this policy.
+These payment features are not active in version 1.0.0 covered by this policy.
 
 If introduced, payment processing will be handled through the relevant providers, such as Google Play, Pix payment institutions, or Stripe, as applicable.
 
@@ -135,6 +135,8 @@ Users should avoid storing unnecessary sensitive personal information and take a
 
 Depending on the applicable law, including Brazil's General Data Protection Law (LGPD), the GDPR, and relevant United States state privacy laws, users may have rights to access, correct, delete, or request information about the processing of their personal data.
 
+Where applicable, users may also withdraw consent for processing based on consent without affecting the lawfulness of prior processing, and lodge a complaint with the competent data protection authority.
+
 Locally stored information can be managed using available application features.
 
 Privacy choices related to Google advertising services may be managed through the consent tools provided in the application, when applicable.
@@ -151,7 +153,7 @@ The latest version will be published on this page, together with its update date
 
 **Application:** CheckTrip  
 **Platform:** Android  
-**Developer:** CheckTrip — Independent Application Developer  
+**Responsible party:** Rômulo Gandolfe — Shiny Scalp, independent app developer  
 **Privacy contact:** shinyscalpapps@gmail.com
 
 ---
